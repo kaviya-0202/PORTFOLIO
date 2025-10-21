@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaviya.S | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+
+  <section id="home" class="section home-section">
+    <div class="content">
+      <img src="images/profile.png" alt="Kaviya S" class="profile-photo" />
+      <h1>Hi, I'm <span>Kaviya S</span></h1>
+      <p>A Computer Science Engineering student passionate about 
+         <strong>Web Development</strong> and <strong>Java Programming</strong>.
+      </p>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section about-section">
+    <h2>About Me</h2>
+    <p>I’m <strong>Kaviya S</strong>, a dedicated learner who enjoys creating responsive and user-friendly web experiences that combine creativity and logic.</p>
+
+    <div class="skills">
+      <h3>Skills</h3>
+      <strong>Technical:</strong>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Java Programming (Intermediate)</li>
+        <li>Python (Intermediate)</li>
+      </ul>
+      <strong>Soft Skills:</strong>
+      <ul>
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Problem-Solving</li>
+      </ul>
+    </div>
+
+
+  
+  <section id="education" class="section education-section">
+    <h2>Education</h2>
+    <p><strong>B.E. Computer Science Engineering</strong><br>
+    VSB College of Engineering Technical Campus, 2023–2027</p>
+  </section>
+
+  
+  <section id="projects" class="section projects-section">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Portfolio Website</strong> – A responsive personal portfolio built with HTML, CSS, and JavaScript.</li>
+      <li><strong>Personal To-Do List</strong> – A simple app to manage daily tasks.</li>
+      <li><strong>ATM</strong> – An interface for basic bank account operations (HTML, CSS).</li>
+      <li><strong>College</strong> – A web app for college info built with React, MongoDB, Node.js, HTML, CSS.</li>
+    </ul>
+  </section>
+
+  
+  <section id="internship" class="section internship-section">
+    <h2>Internship</h2>
+    <ul>
+      <li><strong>MERN Stack Web Development Intern</strong> – 1-month internship at Pumo Technovation (HTML, CSS, JS).</li>
+      <li><strong>Python Programming Intern</strong> – 1-month internship at Vaultsofcode.</li>
+    </ul>
+  </section>
+
+  
+  <section id="contact" class="section contact-section">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:kaviyakaviya11376@gmail.com">kaviyakaviya11376@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/kaviya-s-b22252326" target="_blank">linkedin.com/in/kaviya-s</a></p>
+    <p>GitHub: <a href="https://github.com/kaviya-0202" target="_blank">github.com/kaviya-0202</a></p>
+  </section>
+<button class="resume-btn" onclick="window.open('Resume_kaviya_S.pdf', '_blank')">
+  📄 View My Resume
+</button>
+
+
+  <script>
+    const links = document.querySelectorAll("nav a");
+    window.addEventListener("scroll", () => {
+      const fromTop = window.scrollY + 60;
+      links.forEach(link => {
+        const section = document.querySelector(link.hash);
+        if (section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop) {
+          links.forEach(l => l.classList.remove("active"));
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
